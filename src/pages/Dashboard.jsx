@@ -48,7 +48,6 @@ function Dashboard() {
                                 <p className="logout">Logout</p>
                             </div>
                         )}
-
                     </div>
 
                 </div>
@@ -62,14 +61,23 @@ function Dashboard() {
                     Here's what's happening with your properties today.
                 </p>
 
-                {/* Stats Cards */}
+                {/* Stats Cards - Horizontal Row */}
                 <StatsCards />
                 
-                {/* Charts Section */}
-                <ChartsSection />
+                {/* Dashboard Sections */}
+                <div className="dashboard-sections">
+                    {/* Charts Section */}
+                    <div className="charts-section">
+                        <h2 className="section-title">Analytics Overview</h2>
+                        <ChartsSection />
+                    </div>
 
-                {/* Activity Table */}
-                <ActivityTable />
+                    {/* Recent Activities Section */}
+                    <div className="activities-section">
+                        <h2 className="section-title">Recent Activities</h2>
+                        <ActivityTable />
+                    </div>
+                </div>
 
             </div>
 

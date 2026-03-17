@@ -204,7 +204,15 @@ td {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 25px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: white;
+  padding: 15px 30px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  width: 100%;
+  left: 0;
+  right: 0;
 }
 
 .searchBar {
@@ -400,7 +408,7 @@ td {
   flex-wrap: nowrap;
   gap: 25px;
   /* more spacing between cards */
-  justify-content: center;
+  justify-content: space-between;
   margin: 20px 0;
 }
 
@@ -599,6 +607,36 @@ td {
   background-color: #e5e7eb;
   /* light gray line */
   margin-top: 15px;
+}
+
+/* Dashboard Sections Layout */
+.dashboard-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.charts-section {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.activities-section {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.section-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0 0 20px 0;
+  font-family: 'Arimo', sans-serif;
 }
 
 /* Sticky Header Container */
@@ -854,7 +892,7 @@ button {
   display: flex;
   align-items: center;
   gap: 12px;
-  padding: 10px 20px;
+  padding: 12px 20px;
   margin-right: 20px;
   text-decoration: none;
   color: #6b7280;
@@ -862,6 +900,8 @@ button {
   border-radius: 0 25px 25px 0;
   border-left: 4px solid transparent;
   transition: 0.2s;
+  width: 100%;
+  box-sizing: border-box;
 }
 
 .menu li a:hover {
@@ -1100,4 +1140,305 @@ button {
 
 .modal-contact-btn:hover {
   background: #6d28d9;
+}
+
+/* Properties Page Styles */
+.properties-page {
+  padding: 2rem;
+  font-family: 'Arimo', sans-serif;
+  background-color: #ffffff;
+  min-height: 100vh;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.page-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0;
+  font-family: 'Arimo', sans-serif;
+}
+
+.page-subtitle {
+  color: #666666;
+  font-size: 1rem;
+  margin: 0.5rem 0 0 0;
+  font-family: 'Arimo', sans-serif;
+}
+
+.btn-primary {
+  background-color: #6366f1;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: 'Arimo', sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: background-color 0.2s;
+}
+
+.btn-primary:hover {
+  background-color: #4f46e5;
+}
+
+.btn-secondary {
+  padding: 0.75rem 1.5rem;
+  border: 1px solid #e5e7eb;
+  background-color: white;
+  color: #666666;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: 'Arimo', sans-serif;
+  transition: background-color 0.2s;
+}
+
+.btn-secondary:hover {
+  background-color: #f9fafb;
+}
+
+.btn-icon {
+  font-size: 1.25rem;
+}
+
+/* Form Styles */
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  font-family: 'Arimo', sans-serif;
+}
+
+.form-input,
+.form-select {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  font-family: 'Arimo', sans-serif;
+  outline: none;
+}
+
+.form-input:focus,
+.form-select:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+}
+
+.modal-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+  margin-top: 1.5rem;
+}
+
+/* Properties Grid */
+.properties-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.property-card {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  border: 1px solid #e5e7eb;
+}
+
+.property-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.property-header {
+  padding: 2rem 1rem;
+  text-align: center;
+  position: relative;
+}
+
+.property-icon {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+.property-details {
+  padding: 1.5rem;
+}
+
+.property-name {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0 0 0.5rem 0;
+  font-family: 'Arimo', sans-serif;
+}
+
+.property-info {
+  margin-bottom: 0.75rem;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #666666;
+  font-size: 0.875rem;
+  margin-bottom: 0.25rem;
+  font-family: 'Arimo', sans-serif;
+}
+
+.info-icon {
+  font-size: 1rem;
+}
+
+.property-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.status-badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  display: inline-block;
+  font-family: 'Arimo', sans-serif;
+}
+
+.status-badge.large {
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+}
+
+.view-details {
+  color: #6366f1;
+  font-size: 0.875rem;
+  font-weight: 500;
+  font-family: 'Arimo', sans-serif;
+}
+
+/* Add Property Card */
+.add-property-card {
+  background-color: white;
+  border-radius: 12px;
+  border: 2px dashed #d1d5db;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 320px;
+  cursor: pointer;
+  transition: all 0.2s;
+  padding: 2rem;
+}
+
+.add-property-card:hover {
+  border-color: #6366f1;
+  background-color: #f8f9ff;
+}
+
+.add-icon {
+  font-size: 3rem;
+  color: #6366f1;
+  margin-bottom: 1rem;
+}
+
+.add-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0;
+  text-align: center;
+  font-family: 'Arimo', sans-serif;
+}
+
+.add-subtitle {
+  color: #666666;
+  font-size: 0.875rem;
+  margin: 0.5rem 0 0 0;
+  text-align: center;
+  font-family: 'Arimo', sans-serif;
+}
+
+/* Property Details Modal */
+.property-details-modal {
+  max-width: 600px;
+}
+
+.property-details-content {
+  margin-bottom: 1.5rem;
+}
+
+.property-detail-header {
+  padding: 2rem;
+  text-align: center;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.property-detail-icon {
+  font-size: 4rem;
+}
+
+.property-detail-info {
+  background: #f9fafb;
+  padding: 1.5rem;
+  border-radius: 8px;
+}
+
+.property-detail-name {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0 0 1.5rem 0;
+  font-family: 'Arimo', sans-serif;
+}
+
+.detail-section {
+  margin-bottom: 1.5rem;
+}
+
+.detail-section:last-child {
+  margin-bottom: 0;
+}
+
+.detail-section h4 {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #666666;
+  margin: 0 0 0.5rem 0;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-family: 'Arimo', sans-serif;
+}
+
+.detail-section p {
+  font-size: 1rem;
+  color: #1a1a1a;
+  margin: 0;
+  font-family: 'Arimo', sans-serif;
 }
